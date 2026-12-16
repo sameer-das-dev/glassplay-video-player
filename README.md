@@ -1,2 +1,87 @@
-# glassplay-video-player
-🎬 GlassPlay: a sleek glassmorphism video player for the web with smooth controls and a modern frosted-glass design.
+<div align="center">
+
+# 🎬 GlassPlay
+
+**A modern video player with frosted-glass looks and Material 3 design.**
+
+💻 Developed by **Sameer Das** · 📅 December 16, 2026
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-7c9cff?style=for-the-badge)](https://glassplayvideoplayerdotcom.edgeone.dev/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+[View Live Demo](https://glassplayvideoplayerdotcom.edgeone.dev/) · [Report Bug](https://github.com/sameer-das-dev/glassplay-video-player/issues) · [Request Feature](https://github.com/sameer-das-dev/glassplay-video-player/issues)
+
+</div>
+
+---
+
+## 📸 Preview
+
+<!-- TODO: Add a screenshot or GIF of the player -->
+<img width="1920" height="1487" alt="SCREEN~1" src="https://github.com/user-attachments/assets/38f818c3-40b8-469a-af05-8c4dc906d78d" />
+## ✨ About
+
+GlassPlay is a modern web video player that blends a glassmorphism look with Google's Material 3 design language. Frosted-glass controls float over your video, while Material 3 gives it clean typography, rounded shapes, and smooth, expressive motion.
+
+## 🚀 Features
+
+- 🪟 **Glassmorphism UI**: frosted, translucent controls with a blur effect
+- 🎨 **Material 3 design**: modern rounded components, clean typography, and a cohesive color system
+<!-- TODO: Keep only the features your player really has, for example: fullscreen, playback speed, keyboard shortcuts, playlist, subtitles, picture-in-picture -->
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+| -------- | ---------- |
+| Markup   | HTML5      |
+| Styling  | CSS3       |
+| Logic    | JavaScript |
+| Hosting  | EdgeOne Pages |
+| Design   | Material 3 + Glassmorphism |
+
+
+<!-- TODO: Update with your real stack, e.g. React, Tailwind -->
+
+## 📦 Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/sameer-das-dev/glassplay-video-player.git
+
+# Go into the project folder
+cd glassplay-video-player
+
+<!-- TODO: Match this with your real folders -->
+
+## 🌐 Deployment
+
+Deployed on **EdgeOne Pages**.
+Live site: https://glassplayvideoplayerdotcom.edgeone.dev/
+
+## 🗺️ Roadmap
+
+- [ ] Playlist support
+- [ ] Subtitle support
+- [ ] Picture-in-picture mode
+
+## 👨‍💻 Developer
+
+**Sameer Das**
+- GitHub: [@sameer-das-dev](https://github.com/sameer-das-dev)
+- Email: [contactsameerdas73@gmail.com](mailto:contactsameerdas73@gmail.com)
+- Live Project: [GlassPlay](https://glassplayvideoplayerdotcom.edgeone.dev/)
+- Published: December 16, 2026
+
+## 📄 License
+
+Distributed under the MIT License. © 2026 Sameer Das
+
+---
+
+<div align="center">
+
+⭐ If you like GlassPlay, please give it a star! ⭐
+
+</div>
